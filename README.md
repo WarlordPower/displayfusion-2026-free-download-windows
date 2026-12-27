@@ -1,6 +1,7 @@
 <p align="center"><img src="screenshots/logo.png" alt="DisplayFusion 2026 logo" width="96"></p>
 <h1 align="center">DisplayFusion 2026</h1>
 <p align="center">Multi-monitor utility for Windows with taskbars on every display, window management, wallpapers, hotkeys, triggers and scripting</p>
+<p align="center"><b>DisplayFusion 2026 12.2 — free download for Windows 10/11 (full version, offline installer, x64)</b></p>
 <p align="center">
   <img alt="License" src="https://img.shields.io/badge/license-MPL--2.0-blue">
   <img alt="Windows" src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6">
@@ -108,6 +109,14 @@ Yes, with the Pro licence. Each taskbar can show only the windows on that monito
 A profile stores resolution, orientation, wallpaper and window layout for a set of displays. Switching to a docking station or a second desk can load the matching profile, and one monitor can be split into virtual monitors.
 
 </details>
+
+<details>
+<summary>Where can I download DisplayFusion 2026 for Windows 11/10?</summary>
+
+Use the download button on this page — it opens the DisplayFusion 2026 12.2 offline installer guide for Windows 10/11 (x64) with system requirements, screenshots and FAQ. Keywords: displayfusion 2026 free download, displayfusion 2026 download for Windows.
+
+</details>
+
 
 ## Notes
 
