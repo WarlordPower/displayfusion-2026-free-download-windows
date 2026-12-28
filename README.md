@@ -1,12 +1,14 @@
 <p align="center"><img src="screenshots/logo.png" alt="DisplayFusion 2026 logo" width="96"></p>
 <h1 align="center">DisplayFusion 2026</h1>
 <p align="center">Multi-monitor utility for Windows with taskbars on every display, window management, wallpapers, hotkeys, triggers and scripting</p>
-<p align="center"><b>DisplayFusion 2026 12.2 — free download for Windows 10/11 (full version, offline installer, x64)</b></p>
+<p align="center"><b>DisplayFusion 2026 12.2 — free download for Windows 10/11 (full version, offline installer, x64) · Updated December 2026</b></p>
 <p align="center">
   <img alt="License" src="https://img.shields.io/badge/license-MPL--2.0-blue">
   <img alt="Windows" src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6">
   <img alt="Version" src="https://img.shields.io/badge/version-12.2-informational">
 </p>
+
+<p align="center"><a href="#screenshots">Screenshots</a> · <a href="#features">Features</a> · <a href="#how-to-install">How to install</a> · <a href="#requirements">Requirements</a> · <a href="#faq">FAQ</a></p>
 
 <p align="center">
   <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
@@ -18,35 +20,36 @@ The 12.2 release updates the installer for Windows 11 Administrator Protection m
 
 ## Screenshots
 
-![DisplayFusion Monitor Configuration window showing monitor layout, resolution and profile controls](screenshots/df_monitor_config.jpg)
+![DisplayFusion Monitor Configuration window showing monitor layout, resolution and profile controls](screenshots/displayfusion-2026-2.jpg)
 
-![DisplayFusion Alt+Tab window list shown across a three-monitor desktop](screenshots/df_alttab.jpg)
+![DisplayFusion Alt+Tab window list shown across a three-monitor desktop](screenshots/displayfusion-2026-1.jpg)
 
-![DisplayFusion Monitor Splits dialog dividing one display into zones](screenshots/df_monitor_splits.jpg)
+![DisplayFusion Monitor Splits dialog dividing one display into zones](screenshots/displayfusion-2026-3.jpg)
 
 <p align="center">
   <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
-## What's inside
+## Features
+
 
 - **Taskbars on every monitor:** Each display gets its own Windows taskbar with pinned shortcuts, jump lists, system tray buttons and per-monitor settings, and 12.2 fixes button ordering and removal on the primary bar.
-
 - **Window management:** Move a window to the next monitor, maximise across displays, snap into zones, or mirror one monitor or a single window with a click or a hotkey.
-
 - **Alt+Tab replacement:** The built-in Alt+Tab handler can list windows from all monitors or only the current one, with previews and per-monitor filtering; 12.2 fixes a crash in this window.
-
 - **Monitor configuration:** Create monitor profiles, split one display into up to nine virtual monitors, set resolutions and orientations per profile, and fade monitors the cursor is not on.
-
 - **Wallpapers:** Set different wallpapers per monitor, use slideshows and WallpaperFusion sources, load JPEG XL images, assign wallpapers by monitor bounds and keep a global image history.
-
 - **Hotkeys and Triggers:** Bind any function to a key combination, or make window events such as focus change, title change or monitor plug-in run a chain of actions automatically.
-
 - **Scripts and titlebar buttons:** Scripted Functions use the BFS API and add custom titlebar buttons, while 12.2 adds GetWindowAtPosition and a button to swap the icon sets of those buttons.
-
 - **Remote control and free edition:** The Android and iOS companion apps change monitor settings from a phone, and the free edition handles window moving, snapping and basic hotkeys before a Pro licence is needed.
 
-## How it works
+## What's new in 12.2
+
+- **Taskbars on every monitor**
+- **Window management**
+- **Alt+Tab replacement**
+- **Monitor configuration**
+
+## How to install
 
 1. Press the download button on this page and save the DisplayFusion installer for Windows from the landing page, then run the setup and reboot if it asks to install the .NET runtime.
 2. Start DisplayFusion and open Settings; the Compatibility and Monitor Configuration tabs detect the connected displays, their resolution and the profile to use.
@@ -125,6 +128,13 @@ Independent build. This Windows package was assembled by independent maintainers
 <p align="center">
   <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
+
+
+*Search tags: displayfusion 2026 · displayfusion 2026 free download · displayfusion 2026 full version · displayfusion 2026 offline installer · displayfusion 2026 windows 11 · displayfusion 2026 windows 10 · displayfusion 2026 setup · displayfusion 2026 x64*
+
+## Credits
+
+This guide and its screenshots were prepared by independent maintainers. Windows is a trademark of Microsoft Corporation. All product names, logos, and brands are property of their respective owners.
 
 ## License
 
