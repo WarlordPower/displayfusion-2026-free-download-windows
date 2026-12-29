@@ -32,7 +32,6 @@ The 12.2 release updates the installer for Windows 11 Administrator Protection m
 
 ## Features
 
-
 - **Taskbars on every monitor:** Each display gets its own Windows taskbar with pinned shortcuts, jump lists, system tray buttons and per-monitor settings, and 12.2 fixes button ordering and removal on the primary bar.
 - **Window management:** Move a window to the next monitor, maximise across displays, snap into zones, or mirror one monitor or a single window with a click or a hotkey.
 - **Alt+Tab replacement:** The built-in Alt+Tab handler can list windows from all monitors or only the current one, with previews and per-monitor filtering; 12.2 fixes a crash in this window.
@@ -120,7 +119,6 @@ Use the download button on this page — it opens the DisplayFusion 2026 12.2 of
 
 </details>
 
-
 ## Notes
 
 Independent build. This Windows package was assembled by independent maintainers and is not an official release from the vendor named above. Product names and logos belong to their owners, and nothing here implies endorsement. The build is provided as is, without warranty of any kind.
@@ -128,9 +126,6 @@ Independent build. This Windows package was assembled by independent maintainers
 <p align="center">
   <a href="https://software-expert.cc/download_displayfusion-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
-
-
-*Search tags: displayfusion 2026 · displayfusion 2026 free download · displayfusion 2026 full version · displayfusion 2026 offline installer · displayfusion 2026 windows 11 · displayfusion 2026 windows 10 · displayfusion 2026 setup · displayfusion 2026 x64*
 
 ## Credits
 
