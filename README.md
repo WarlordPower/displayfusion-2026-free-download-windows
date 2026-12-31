@@ -11,7 +11,7 @@
 <p align="center"><a href="#screenshots">Screenshots</a> · <a href="#features">Features</a> · <a href="#how-to-install">How to install</a> · <a href="#requirements">Requirements</a> · <a href="#faq">FAQ</a></p>
 
 <p align="center">
-  <a href="https://software-expert.cc/download_displayfusion-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cv/download_displayfusion-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 DisplayFusion 2026 is the current Windows build of Binary Fortress Software's multi-monitor utility. Version 12.2 was published on 9 December 2026 and comes as a paid Pro edition with a free trial. The program puts a full taskbar on each connected monitor, moves and snaps windows between displays, manages multi-monitor wallpapers, and fires custom actions from hotkeys, titlebar buttons or window events.
@@ -27,7 +27,7 @@ The 12.2 release updates the installer for Windows 11 Administrator Protection m
 ![DisplayFusion Monitor Splits dialog dividing one display into zones](screenshots/displayfusion-2026-3.jpg)
 
 <p align="center">
-  <a href="https://software-expert.cc/download_displayfusion-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cv/download_displayfusion-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 ## Features
@@ -124,7 +124,7 @@ Use the download button on this page — it opens the DisplayFusion 2026 12.2 of
 Independent build. This Windows package was assembled by independent maintainers and is not an official release from the vendor named above. Product names and logos belong to their owners, and nothing here implies endorsement. The build is provided as is, without warranty of any kind.
 
 <p align="center">
-  <a href="https://software-expert.cc/download_displayfusion-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cv/download_displayfusion-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 ## Credits
